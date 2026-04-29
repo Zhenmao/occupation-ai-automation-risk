@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Occupation AI Automation Risk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/loader.css" />
+  </head>
+  <body>
+    <main class="stack">
+      <div class="header">
+        <h1
+          >Occupation <br />
+          AI Automation <br />
+          Risk</h1
+        >
+        <div class="stack intro">
+          <p
+            ><a href="https://www.aiexposure.org" target="_blank"
+              >AI Exposure</a
+            >
+            collects and analyzes AI's impact on American jobs. It calculates AI
+            risk scores ranging from 0 to 100 for 925 occupations.</p
+          >
+          <ul class="stack color-legend">
+            <li>
+              <span
+                class="swatch"
+                style="--color-swatch: var(--color-low)"
+              ></span>
+              <span>Low Risk (0–20)</span>
+            </li>
+            <li>
+              <span
+                class="swatch"
+                style="--color-swatch: var(--color-moderate)"
+              ></span>
+              <span>Moderate Risk (21–40)</span>
+            </li>
+            <li>
+              <span
+                class="swatch"
+                style="--color-swatch: var(--color-elevated)"
+              ></span>
+              <span>Elevated Risk (41–60)</span>
+            </li>
+            <li>
+              <span
+                class="swatch"
+                style="--color-swatch: var(--color-high)"
+              ></span>
+              <span>High Risk (61–80)</span>
+            </li>
+            <li>
+              <span
+                class="swatch"
+                style="--color-swatch: var(--color-very-high)"
+              ></span>
+              <span>Very High Risk (81–100)</span>
+            </li>
+          </ul>
+          <p
+            >The visualization below is a
+            <a
+              href="https://www.aiexposure.org/tools/salary-risk"
+              target="_blank"
+              >remake</a
+            >. It shows the relation between risk scores and occupation medium
+            wages. Each circle represents an occupation. The size represents the
+            US employment number.</p
+          >
+        </div>
+      </div>
+      <div id="loader" class="loader-wrapper">
+        <div class="loader"></div>
+      </div>
+      <div id="body" class="body" hidden>
+        <div class="panel">
+          <label for="input" class="visually-hidden">Search occupations</label>
+          <input
+            type="search"
+            class="search"
+            id="search"
+            placeholder="Search occupations…"
+          />
+        </div>
+        <div id="chart"></div>
+      </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
