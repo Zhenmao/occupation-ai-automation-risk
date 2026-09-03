@@ -33,6 +33,10 @@ a {
 }
 
 :root {
+  --font-size-9xl: 9.313rem;
+  --font-size-8xl: 7.451rem;
+  --font-size-7xl: 5.96rem;
+  --font-size-6xl: 4.768rem;
   --font-size-5xl: 3.815rem;
   --font-size-4xl: 3.052rem;
   --font-size-3xl: 2.441rem;
@@ -75,9 +79,16 @@ body {
 
 h1 {
   font-family: var(--font-family-heading);
-  font-size: var(--font-size-4xl);
+  font-size: var(--font-size-5xl);
   font-weight: var(--font-weight-heading);
   line-height: var(--line-height-heading);
+  text-wrap: nowrap;
+}
+
+@media (width >= 32rem) {
+  h1 {
+    font-size: var(--font-size-7xl);
+  }
 }
 
 main {
@@ -87,17 +98,17 @@ main {
 
 .header {
   --space: 2rem;
-  width: min(100% - 2rem, 60rem);
+  width: min(100% - 2rem, 65rem);
   margin-inline: auto;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: var(--space);
+  gap: var(--space) calc(var(--space) * 2);
 }
 
 .intro {
   --space: 1rem;
-  flex-basis: 40rem;
+  flex: 1 1 25rem;
 }
 
 .color-legend {
